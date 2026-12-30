@@ -13,7 +13,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: <https://github.com/andrenormanlang/react-advice-generator-app/tree/main/src>
-- Live Site URL: <https://advice-generator-with-api.netlify.app//>
+- Live Site URL: <https://advice-generator-with-api-andre.vercel.app/>
 
 ### Built with
 
